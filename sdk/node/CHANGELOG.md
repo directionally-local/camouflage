@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.14.2](https://github.com/directionally-local/camouflage/compare/camouflage-tui-v2.14.1...camouflage-tui-v2.14.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **sdk:** point package metadata at the org repo so provenance validates ([449ec3b](https://github.com/directionally-local/camouflage/commit/449ec3b0bf062ef947368832e8787c0b6e6f776e))
+
 ## [2.14.1](https://github.com/directionally-local/camouflage/compare/camouflage-tui-v2.14.0...camouflage-tui-v2.14.1) (2026-12-14)
 
 
