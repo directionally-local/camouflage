@@ -52,9 +52,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/sinameraji/camouflage.git",
+    "url": "https://github.com/directionally-local/camouflage.git",
     "directory": "sdk/node"
   },
-  "homepage": "https://github.com/sinameraji/camouflage",
-  "bugs": "https://github.com/sinameraji/camouflage/issues"
+  "homepage": "https://github.com/directionally-local/camouflage",
+  "bugs": "https://github.com/directionally-local/camouflage/issues"
 }

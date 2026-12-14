@@ -647,7 +647,7 @@ function spawnError(err, bin) {
     return new Error(
       `camouflage: could not find renderer binary "${bin}". ` +
       `Try reinstalling: npm rebuild camouflage-tui\n` +
-      `Or install from source: cargo install --git https://github.com/sinameraji/camouflage camouflage-tui\n` +
+      `Or install from source: cargo install --git https://github.com/directionally-local/camouflage camouflage-tui\n` +
       `Or pass { bin: "/absolute/path/to/camouflage-tui" } to mount().`,
     );
   }
