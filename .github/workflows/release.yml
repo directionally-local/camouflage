@@ -42,7 +42,10 @@ jobs:
           - target: aarch64-apple-darwin
             os: macos-15
           - target: x86_64-apple-darwin
-            os: macos-15
+            # Intel runner: the arm64 macos-15 image cross-compiles, but GitHub keeps
+            # those jobs queued for long stretches on this plan (two in a row today),
+            # and a release should not wait on a runner label.
+            os: macos-15-intel
           - target: x86_64-pc-windows-msvc
             os: windows-latest
           - target: x86_64-unknown-linux-gnu
