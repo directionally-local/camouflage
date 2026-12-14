@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.14.1](https://github.com/directionally-local/camouflage/compare/camouflage-tui-v2.14.0...camouflage-tui-v2.14.1) (2026-12-14)
+
+
+### Miscellaneous Chores
+
+* release 2.14.1 ([1083acc](https://github.com/directionally-local/camouflage/commit/1083acc3051449eed56cf280898f98ce9aac5162))
+
 ## [2.14.0](https://github.com/sinameraji/camouflage/compare/camouflage-tui-v2.13.3...camouflage-tui-v2.14.0) (2026-11-28)
 
 
